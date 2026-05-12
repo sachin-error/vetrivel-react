@@ -1,0 +1,39 @@
+.about-page { background: #f7f8f9; min-height: 80vh; padding-bottom: 60px; }
+
+.page-banner { background: linear-gradient(135deg, #004274, #00335A); padding: 50px 0 40px; margin-bottom: 50px; }
+.page-banner-title { color: #fff; font-family: 'Lora', serif; font-size: 30px; font-weight: 400; text-transform: capitalize; margin-bottom: 8px; }
+.page-banner-subtitle { color: rgba(255,255,255,0.75); font-size: 15px; }
+
+.about-container { display: flex; flex-direction: column; gap: 60px; }
+
+.about-heading { font-family: 'Lora', serif; font-size: 26px; font-weight: 400; color: #222; margin-bottom: 20px; text-transform: capitalize; }
+.text-center { text-align: center; }
+
+/* Intro */
+.about-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.about-text p { font-size: 15px; color: #555; line-height: 1.75; margin-bottom: 14px; }
+.about-cta { display: flex; gap: 14px; margin-top: 24px; }
+.about-image img { border-radius: 8px; width: 100%; object-fit: cover; aspect-ratio: 4/3; }
+
+/* Values */
+.values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 10px; }
+.value-card { background: #fff; padding: 28px 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+.value-icon { font-size: 32px; display: block; margin-bottom: 14px; }
+.value-title { font-size: 15px; font-weight: 600; color: #222; margin-bottom: 8px; font-family: 'Roboto', sans-serif; text-transform: none; }
+.value-desc { font-size: 14px; color: #666; line-height: 1.6; }
+
+/* Contact Info */
+.about-contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.about-contact-item { background: #fff; padding: 20px; border-radius: 8px; display: flex; align-items: flex-start; gap: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.about-contact-icon { font-size: 24px; flex-shrink: 0; }
+.about-contact-item div { display: flex; flex-direction: column; gap: 4px; }
+.about-contact-item strong { font-size: 13px; font-weight: 600; color: #444; }
+.about-contact-item a, .about-contact-item span { font-size: 14px; color: #555; text-decoration: none; }
+.about-contact-item a:hover { color: #00aeff; }
+
+@media (max-width: 1199px) { .values-grid, .about-contact-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 767px) {
+  .about-intro { grid-template-columns: 1fr; }
+  .values-grid, .about-contact-grid { grid-template-columns: 1fr; }
+  .about-cta { flex-direction: column; }
+}

@@ -1,0 +1,68 @@
+.properties-page { background: #f7f8f9; min-height: 80vh; padding-bottom: 60px; }
+
+.page-banner {
+  background: linear-gradient(135deg, #004274, #00335A);
+  padding: 50px 0 40px;
+  margin-bottom: 36px;
+}
+.page-banner-title {
+  color: #fff;
+  font-family: 'Lora', serif;
+  font-size: 30px;
+  font-weight: 400;
+  text-transform: capitalize;
+  margin-bottom: 8px;
+}
+.page-banner-subtitle { color: rgba(255,255,255,0.75); font-size: 15px; }
+
+.props-filters-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #fff;
+  border-radius: 6px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.props-filter-group, .props-sort-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.props-sort-label { font-size: 13px; color: #666; white-space: nowrap; }
+
+.props-filter-select {
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid #dce0e0;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+  color: #222;
+  background: #fff;
+  cursor: pointer;
+  outline: none;
+}
+.props-filter-select:focus { border-color: #00aeff; }
+
+.props-count { margin-left: auto; font-size: 13px; color: #888; white-space: nowrap; }
+
+.props-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.props-empty {
+  text-align: center;
+  padding: 60px 0;
+  font-size: 16px;
+  color: #888;
+}
+
+@media (max-width: 991px) { .props-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 575px)  { .props-grid { grid-template-columns: 1fr; } }
